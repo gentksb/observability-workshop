@@ -9,7 +9,7 @@ weight: 2
 
 {{% /notice %}}
 
-![サービスダッシュボード](../images/apm-service-dashboard.png)
+![サービスダッシュボード](../images/apm-service-dashboard.webp)
 
 {{% notice title="演習" style="green" icon="running" %}}
 
@@ -22,7 +22,7 @@ weight: 2
 
 {{% /notice %}}
 
-![APM探索](../images/apm-business-workflow.png)
+![APM探索](../images/apm-business-workflow.webp)
 
 {{% notice title="演習" style="green" icon="running" %}}
 
@@ -36,6 +36,6 @@ weight: 2
 {{< /tabs >}}
 {{% /notice %}}
 
-![APMサービスチャート](../images/apm-service-popup-chart.png)
+![APMサービスチャート](../images/apm-service-popup-chart.webp)
 
 このエラー率にパターンがあるかどうかを理解する必要があります。そのための便利なツール、**Tag Spotlight**があります。
